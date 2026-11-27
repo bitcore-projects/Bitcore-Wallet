@@ -54,7 +54,7 @@ Most questions about the wallet end with the same three checks: the current rele
 - A pasted address does not match the one copied. Clear the clipboard and copy again from the wallet, because clipboard malware swaps addresses after the copy. [How to send bitcoin safely](https://github.com/bitcore-projects/learn/blob/HEAD/how-to/send-bitcoin.md) has the habit that stops it.
 - The computer was shared or repaired. Treat the phrase as exposed, create a new wallet and move the coins to it. [How to protect your Bitcoin wallet from malware](https://github.com/bitcore-projects/learn/blob/HEAD/how-to/protect-wallet-from-malware.md) covers the cleanup.
 
-## Questions people ask
+## Questions people ask.
 
 ### Is Bitcore Wallet free?
 
